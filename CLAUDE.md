@@ -2,6 +2,8 @@
 
 Hama.Provider is a custom metadata provider for Plex. What it covers is in `README.md`.
 
+Python, standard library only so far. Tests: `python -m unittest`.
+
 ## Where things go
 
 Write each rule in one place, next to what it's about, and link to it from elsewhere. Add a file only when there's something to put in it:
